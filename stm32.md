@@ -7,4 +7,6 @@
 | jtagコネクタ(ケーブル) | CAB-09556 | [digikey](https://www.digikey.jp/ja/products/detail/sparkfun-electronics/CAB-09556/5673773) | 2859(859+2000) | |
 | jtagコネクタ(ケーブル) | CAB-15364 | [mouser](https://www.mouser.jp/ProductDetail/SparkFun/CAB-15364?qs=mAH9sUMRCtt46CPfR8P%2F%2FA%3D%3D) | 2342(342+2000) | |
 | ユニバーサル基板 |  | [秋月](https://akizukidenshi.com/catalog/g/g104707/) | 140 | |
+| 電源コネクタ(基板) | pico blade | [千石](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-4B5T) | | | 
 | 電源コネクタ | | | | | 
+| ケーブル | pico blade 2P | [amazon](https://www.amazon.co.jp/dp/B0B53PMZV1) | | | 
